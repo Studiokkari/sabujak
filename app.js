@@ -66,10 +66,6 @@ function selectMonth(tab) {
   const englishMonth = monthNames.format(new Date(Date.UTC(2026, activeMonth - 1)));
   videoMonth.textContent = `${activeMonth}월호 · ${content.title}`;
   videoMonthEn.textContent = `${englishMonth} · ${content.titleEn}`;
-  videoCards.forEach((card) => {
-    const source = videoSources[activeMonth]?.[card.dataset.videoWeek];
-    card.querySelector(".activity-video-status").textContent = source ? "영상 보기" : "영상 준비 중";
-  });
 }
 
 tabs.forEach((tab, index) => {
